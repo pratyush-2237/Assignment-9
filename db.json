@@ -1,0 +1,22 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "The Importance of Technology",
+      "author": "Pratyush Dutta",
+      "content": "Technology plays an important role in our daily lives. It helps people communicate, learn, work and solve problems more efficiently. Modern technology has transformed education, healthcare and business.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+      "video": "",
+      "createdAt": "2026-12-15"
+    },
+    {
+      "id": "2",
+      "title": "The Power of Learning",
+      "author": "Pratyush Dutta",
+      "content": "Learning is a continuous process that helps us improve our knowledge and skills. Every new experience gives us an opportunity to grow and become better.",
+      "image": "https://images.unsplash.com/photo-1501504905252-473c47e087f8",
+      "video": "",
+      "createdAt": "2026-12-15"
+    }
+  ]
+}
