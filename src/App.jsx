@@ -7,7 +7,7 @@ import BlogDetails from "./components/BlogDetails";
 
 import "./App.css";
 
-const API_URL = "http://localhost:5000/blogs";
+const API_URL = "https://assignment-9-e1xo.onrender.com/blogs";
 
 function App() {
   const [blogs, setBlogs] = useState([]);
